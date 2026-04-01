@@ -5,8 +5,8 @@ const transporter = nodemailer.createTransport({
     port: Number(process.env.MAILTRAP_PORT || 465),
     secure: false,
     auth: {
-        user: process.env.MAILTRAP_USER || "ae6f85b6959143",
-        pass: process.env.MAILTRAP_PASS || "234eb3dd8b722d",
+        user: process.env.MAILTRAP_USER || "",
+        pass: process.env.MAILTRAP_PASS || "",
     },
 });
 
